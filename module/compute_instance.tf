@@ -1,5 +1,5 @@
 # Compute instance running monitoring tool prometheus
-# Antman - Milky Way
+# Antman - Earth - Milky Way
 
 # Compute Instance Linux OS
 resource "google_compute_instance" "prometheus_server" {
