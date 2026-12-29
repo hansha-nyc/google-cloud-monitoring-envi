@@ -1,5 +1,5 @@
 # Google Cloud Provider
-# Antman - Milky Way
+# Antman - Earth - Milky Way
 
 provider "google" {
   project = "your-gcp-project-id"
